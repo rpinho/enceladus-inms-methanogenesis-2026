@@ -1,0 +1,34 @@
+{
+ "n_samples": 58,
+ "real_removed": 4,
+ "Neff": 2.0115001732570037,
+ "trials": 2000,
+ "spikes0": {
+  "mean_removed": 0.3095,
+  "P_any_removed": 0.228,
+  "bias_dex_kept": -0.0030180085103890153,
+  "bias_dex_after_ESD": -0.009135034268265894,
+  "spike_recall": null
+ },
+ "spikes1": {
+  "mean_removed": 1.289,
+  "P_any_removed": 1.0,
+  "bias_dex_kept": 0.11086385967433528,
+  "bias_dex_after_ESD": -0.0086296155495167,
+  "spike_recall": 1.0
+ },
+ "spikes3": {
+  "mean_removed": 3.274,
+  "P_any_removed": 1.0,
+  "bias_dex_kept": 0.2765942895967844,
+  "bias_dex_after_ESD": -0.007148130412622472,
+  "spike_recall": 1.0
+ },
+ "spikes6": {
+  "mean_removed": 6.2615,
+  "P_any_removed": 1.0,
+  "bias_dex_kept": 0.4450212552919078,
+  "bias_dex_after_ESD": -0.007754681201443713,
+  "spike_recall": 1.0
+ }
+}

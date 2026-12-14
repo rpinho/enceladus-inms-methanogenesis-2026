@@ -1,0 +1,9 @@
+dG0(273.15)=-196.7  dG0(298.15)=-193.7 kJ/mol
+M1 9 affinity range (kJ/mol, 2.5-97.5%): [110.  125.4]
+M1 10 affinity range (kJ/mol, 2.5-97.5%): [ 86.  101.4]
+M1 11 affinity range (kJ/mol, 2.5-97.5%): [52.6 68. ]
+M1 12 affinity range (kJ/mol, 2.5-97.5%): [12.3 27.7]
+M2 9 affinity range (kJ/mol, 2.5-97.5%): [78.3 93.7]
+M2 10 affinity range (kJ/mol, 2.5-97.5%): [54.3 69.7]
+M2 11 affinity range (kJ/mol, 2.5-97.5%): [20.9 36.3]
+M2 12 affinity range (kJ/mol, 2.5-97.5%): [-19.4  -4. ]

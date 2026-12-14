@@ -1,0 +1,37 @@
+{
+ "E21-osnb": {
+  "n": 400,
+  "min_dlogL_new_minus_old": -2.9103830456733704e-11,
+  "max": 3829.3799099306343,
+  "frac_new_worse_by_1e-3": 0.0,
+  "frac_new_better_by_1e-3": 0.0025
+ },
+ "E14-csn": {
+  "n": 400,
+  "min_dlogL_new_minus_old": -0.00024256249889731407,
+  "max": 3.8700178265571594e-05,
+  "frac_new_worse_by_1e-3": 0.0,
+  "frac_new_better_by_1e-3": 0.0
+ },
+ "E17-csn": {
+  "n": 400,
+  "min_dlogL_new_minus_old": -0.00019482476636767387,
+  "max": 6.331084296107292e-05,
+  "frac_new_worse_by_1e-3": 0.0,
+  "frac_new_better_by_1e-3": 0.0
+ },
+ "E18-csn": {
+  "n": 400,
+  "min_dlogL_new_minus_old": -0.0003668735735118389,
+  "max": 0.00010155513882637024,
+  "frac_new_worse_by_1e-3": 0.0,
+  "frac_new_better_by_1e-3": 0.0
+ },
+ "E21-csn": {
+  "n": 400,
+  "min_dlogL_new_minus_old": -3.730691969394684e-05,
+  "max": 6.200280040502548e-07,
+  "frac_new_worse_by_1e-3": 0.0,
+  "frac_new_better_by_1e-3": 0.0
+ }
+}

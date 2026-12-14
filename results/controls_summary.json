@@ -1,0 +1,412 @@
+{
+ "C1 E14-csn": {
+  "H2": {
+   "n": 300,
+   "cov95": 0.947,
+   "cov68": 0.7,
+   "median_bias_dex": 0.099,
+   "median_width95_dex": 10.57,
+   "PASS": true
+  },
+  "CH4": {
+   "n": 300,
+   "cov95": 0.927,
+   "cov68": 0.673,
+   "median_bias_dex": -0.008,
+   "median_width95_dex": 0.63,
+   "PASS": true
+  },
+  "CO2": {
+   "n": 300,
+   "cov95": 0.933,
+   "cov68": 0.67,
+   "median_bias_dex": 0.005,
+   "median_width95_dex": 0.56,
+   "PASS": true
+  },
+  "NH3": {
+   "n": 300,
+   "cov95": 0.953,
+   "cov68": 0.69,
+   "median_bias_dex": -0.032,
+   "median_width95_dex": 9.75,
+   "PASS": true
+  },
+  "CH4/H2": {
+   "n": 300,
+   "cov95": 0.947,
+   "cov68": 0.72,
+   "median_bias_dex": -0.156,
+   "median_width95_dex": 10.81,
+   "PASS": false
+  }
+ },
+ "C1 E21-csn": {
+  "H2": {
+   "n": 200,
+   "cov95": 0.925,
+   "cov68": 0.65,
+   "median_bias_dex": 0.004,
+   "median_width95_dex": 10.47,
+   "PASS": true
+  },
+  "CH4": {
+   "n": 200,
+   "cov95": 0.9,
+   "cov68": 0.645,
+   "median_bias_dex": 0.043,
+   "median_width95_dex": 0.59,
+   "PASS": true
+  },
+  "CO2": {
+   "n": 200,
+   "cov95": 0.95,
+   "cov68": 0.74,
+   "median_bias_dex": 0.029,
+   "median_width95_dex": 0.65,
+   "PASS": true
+  },
+  "NH3": {
+   "n": 200,
+   "cov95": 0.925,
+   "cov68": 0.735,
+   "median_bias_dex": 0.01,
+   "median_width95_dex": 9.82,
+   "PASS": true
+  },
+  "CH4/H2": {
+   "n": 200,
+   "cov95": 0.92,
+   "cov68": 0.665,
+   "median_bias_dex": -0.175,
+   "median_width95_dex": 10.8,
+   "PASS": false
+  }
+ },
+ "C1 E21-osnb": {
+  "H2": {
+   "n": 500,
+   "cov95": 0.93,
+   "cov68": 0.66,
+   "median_bias_dex": -0.001,
+   "median_width95_dex": 1.14,
+   "PASS": true
+  },
+  "CO2": {
+   "n": 500,
+   "cov95": 0.902,
+   "cov68": 0.678,
+   "median_bias_dex": -0.006,
+   "median_width95_dex": 0.78,
+   "PASS": true
+  }
+ },
+ "C1mix E14-csn": {
+  "H2": {
+   "n": 150,
+   "cov95": 0.947,
+   "cov68": 0.607,
+   "median_bias_dex": 0.951,
+   "median_width95_dex": 10.9,
+   "PASS": false
+  },
+  "CH4": {
+   "n": 150,
+   "cov95": 0.927,
+   "cov68": 0.653,
+   "median_bias_dex": -0.153,
+   "median_width95_dex": 9.04,
+   "PASS": false
+  },
+  "CO2": {
+   "n": 150,
+   "cov95": 0.947,
+   "cov68": 0.68,
+   "median_bias_dex": 0.043,
+   "median_width95_dex": 0.6,
+   "PASS": true
+  },
+  "NH3": {
+   "n": 150,
+   "cov95": 0.933,
+   "cov68": 0.653,
+   "median_bias_dex": 0.328,
+   "median_width95_dex": 9.68,
+   "PASS": false
+  },
+  "CH4/H2": {
+   "n": 150,
+   "cov95": 0.947,
+   "cov68": 0.6,
+   "median_bias_dex": -1.447,
+   "median_width95_dex": 16.63,
+   "PASS": false
+  }
+ },
+ "C1splice E21-splice": {
+  "CH4/H2": {
+   "n": 500,
+   "cov95": 0.944,
+   "cov68": 0.684,
+   "median_bias_dex": -0.045,
+   "median_width95_dex": 1.6,
+   "PASS": true
+  }
+ },
+ "C1splice E21-splice preA9": {
+  "CH4/H2": {
+   "n": 500,
+   "cov95": 0.832,
+   "cov68": 0.624,
+   "median_bias_dex": 0.036,
+   "median_width95_dex": 1.94,
+   "PASS": false
+  }
+ },
+ "C2 E14-csn": {
+  "HCN": {
+   "threshold_lrt99": 2.45,
+   "test_false_rate": 0.008,
+   "PASS": true
+  },
+  "C2H2": {
+   "threshold_lrt99": 4.41,
+   "test_false_rate": 0.008,
+   "PASS": true
+  },
+  "C2H4": {
+   "threshold_lrt99": 0.05,
+   "test_false_rate": 0.012,
+   "PASS": true
+  },
+  "H2S": {
+   "threshold_lrt99": 4.66,
+   "test_false_rate": 0.008,
+   "PASS": true
+  },
+  "CH3OH": {
+   "threshold_lrt99": 3.37,
+   "test_false_rate": 0.008,
+   "PASS": true
+  },
+  "H2CO": {
+   "threshold_lrt99": 7.86,
+   "test_false_rate": 0.006,
+   "PASS": true
+  },
+  "C2H6": {
+   "threshold_lrt99": 0.39,
+   "test_false_rate": 0.016,
+   "PASS": true
+  },
+  "C3H6": {
+   "threshold_lrt99": 2.9,
+   "test_false_rate": 0.016,
+   "PASS": true
+  },
+  "C3H8": {
+   "threshold_lrt99": 2.2,
+   "test_false_rate": 0.02,
+   "PASS": true
+  },
+  "O2": {
+   "threshold_lrt99": 5.43,
+   "test_false_rate": 0.006,
+   "PASS": true
+  },
+  "Ar": {
+   "threshold_lrt99": 4.43,
+   "test_false_rate": 0.018,
+   "PASS": true
+  }
+ },
+ "C2 E21-csn": {
+  "HCN": {
+   "threshold_lrt99": 2.44,
+   "test_false_rate": 0.012,
+   "PASS": true
+  },
+  "C2H2": {
+   "threshold_lrt99": 3.01,
+   "test_false_rate": 0.006,
+   "PASS": true
+  },
+  "C2H4": {
+   "threshold_lrt99": 0.07,
+   "test_false_rate": 0.02,
+   "PASS": true
+  },
+  "H2S": {
+   "threshold_lrt99": 4.78,
+   "test_false_rate": 0.01,
+   "PASS": true
+  },
+  "CH3OH": {
+   "threshold_lrt99": 3.05,
+   "test_false_rate": 0.026,
+   "PASS": false
+  },
+  "H2CO": {
+   "threshold_lrt99": 3.67,
+   "test_false_rate": 0.01,
+   "PASS": true
+  },
+  "C2H6": {
+   "threshold_lrt99": 0.74,
+   "test_false_rate": 0.002,
+   "PASS": true
+  },
+  "C3H6": {
+   "threshold_lrt99": 3.68,
+   "test_false_rate": 0.004,
+   "PASS": true
+  },
+  "C3H8": {
+   "threshold_lrt99": 2.7,
+   "test_false_rate": 0.008,
+   "PASS": true
+  },
+  "O2": {
+   "threshold_lrt99": 4.39,
+   "test_false_rate": 0.012,
+   "PASS": true
+  },
+  "Ar": {
+   "threshold_lrt99": 3.74,
+   "test_false_rate": 0.022,
+   "PASS": false
+  }
+ },
+ "C3 E14-csn": {
+  "Ar@1e-03": 1.0,
+  "Ar@1e-04": 1.0,
+  "Ar@3e-04": 1.0,
+  "C2H2@1e-03": 1.0,
+  "C2H2@1e-04": 1.0,
+  "C2H2@3e-04": 1.0,
+  "C2H4@1e-03": 0.78,
+  "C2H4@1e-04": 0.52,
+  "C2H4@3e-04": 0.66,
+  "C2H6@1e-03": 1.0,
+  "C2H6@1e-04": 0.96,
+  "C2H6@3e-04": 1.0,
+  "C3H6@1e-03": 1.0,
+  "C3H6@1e-04": 1.0,
+  "C3H6@3e-04": 1.0,
+  "C3H8@1e-03": 1.0,
+  "C3H8@1e-04": 1.0,
+  "C3H8@3e-04": 1.0,
+  "CH3OH@1e-03": 1.0,
+  "CH3OH@1e-04": 1.0,
+  "CH3OH@3e-04": 1.0,
+  "H2CO@1e-03": 1.0,
+  "H2CO@1e-04": 1.0,
+  "H2CO@3e-04": 1.0,
+  "H2S@1e-03": 1.0,
+  "H2S@1e-04": 1.0,
+  "H2S@3e-04": 1.0,
+  "HCN@1e-03": 1.0,
+  "HCN@1e-04": 1.0,
+  "HCN@3e-04": 1.0,
+  "O2@1e-03": 1.0,
+  "O2@1e-04": 1.0,
+  "O2@3e-04": 1.0
+ },
+ "C3 E21-csn": {
+  "Ar@1e-03": 1.0,
+  "Ar@1e-04": 1.0,
+  "Ar@3e-04": 1.0,
+  "C2H2@1e-03": 1.0,
+  "C2H2@1e-04": 1.0,
+  "C2H2@3e-04": 1.0,
+  "C2H4@1e-03": 0.74,
+  "C2H4@1e-04": 0.38,
+  "C2H4@3e-04": 0.5,
+  "C2H6@1e-03": 0.98,
+  "C2H6@1e-04": 0.92,
+  "C2H6@3e-04": 0.98,
+  "C3H6@1e-03": 1.0,
+  "C3H6@1e-04": 1.0,
+  "C3H6@3e-04": 1.0,
+  "C3H8@1e-03": 1.0,
+  "C3H8@1e-04": 1.0,
+  "C3H8@3e-04": 1.0,
+  "CH3OH@1e-03": 1.0,
+  "CH3OH@1e-04": 1.0,
+  "CH3OH@3e-04": 1.0,
+  "H2CO@1e-03": 1.0,
+  "H2CO@1e-04": 1.0,
+  "H2CO@3e-04": 1.0,
+  "H2S@1e-03": 1.0,
+  "H2S@1e-04": 1.0,
+  "H2S@3e-04": 1.0,
+  "HCN@1e-03": 1.0,
+  "HCN@1e-04": 0.98,
+  "HCN@3e-04": 1.0,
+  "O2@1e-03": 1.0,
+  "O2@1e-04": 1.0,
+  "O2@3e-04": 1.0
+ },
+ "C2b E14-csn": {
+  "HCN": {
+   "false_rate": 0.293,
+   "PASS": false
+  },
+  "C2H2": {
+   "false_rate": 0.817,
+   "PASS": false
+  },
+  "C2H4": {
+   "false_rate": 0.09,
+   "PASS": false
+  },
+  "H2S": {
+   "false_rate": 0.01,
+   "PASS": true
+  },
+  "CH3OH": {
+   "false_rate": 0.363,
+   "PASS": false
+  },
+  "H2CO": {
+   "false_rate": 0.23,
+   "PASS": false
+  },
+  "C2H6": {
+   "false_rate": 0.117,
+   "PASS": false
+  },
+  "C3H6": {
+   "false_rate": 0.867,
+   "PASS": false
+  },
+  "C3H8": {
+   "false_rate": 0.583,
+   "PASS": false
+  },
+  "O2": {
+   "false_rate": 0.0,
+   "PASS": true
+  },
+  "Ar": {
+   "false_rate": 0.593,
+   "PASS": false
+  },
+  "recovery_CH4": {
+   "cov95": 0.863,
+   "median_bias_dex": -0.005
+  },
+  "recovery_CO2": {
+   "cov95": 0.92,
+   "median_bias_dex": 0.004
+  },
+  "recovery_NH3": {
+   "cov95": 0.92,
+   "median_bias_dex": 0.02
+  },
+  "recovery_H2": {
+   "cov95": 0.873,
+   "median_bias_dex": 0.021
+  }
+ }
+}

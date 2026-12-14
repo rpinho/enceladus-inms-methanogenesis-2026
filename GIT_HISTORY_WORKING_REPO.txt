@@ -1,0 +1,47 @@
+d51442b 2026-12-14 07:29:50 -0500 R2 (MINOR REVISION, no FATAL): wording fixes, optimiser comparison on real nuisance draws
+71570a3 2026-12-14 07:25:11 -0500 status: referee round 2
+0ddba65 2026-12-14 07:24:59 -0500 A9: C1 E21-csn rerun (CH4 0.90, CO2 0.95; CSN-only CH4/H2 bias fails, not reported)
+8daca2c 2026-12-14 07:16:55 -0500 A9 controls: C1splice PASS (0.944), C1 OSNB PASS (0.93)
+4581c73 2026-12-14 07:06:43 -0500 RESULTS: A9 caveat wording
+5d2c5dc 2026-12-14 07:06:33 -0500 RESULTS: A9 numbers, 273 K robust in all libraries after sign fix
+1404e8d 2026-12-14 07:06:10 -0500 A9: real-fit outcome and A8 sign correction
+1dfea4b 2026-12-14 07:06:03 -0500 A9: real fit rerun with fixed MLE (abundances identical to A6); derive: CH4->0 gives dG->-inf (A8 sign error corrected)
+33a31d2 2026-12-14 06:57:18 -0500 R2 prompt: A9
+6b0a21b 2026-12-14 06:57:02 -0500 eval_controls: NaN quantiles scored as +/-inf; preA9 key kept separate
+79d08a3 2026-12-13 13:43:37 -0500 PARKED on orchestrator STOP: A9 fix in, reruns pending; exact resume point in STATUS.md
+bebb371 2026-12-13 13:25:32 -0500 A9 amendment text
+184cea8 2026-12-13 13:25:18 -0500 C1splice result before A9 fix (coverage 0.63 as scored, 0.75 with NaN=+inf): led to the MLE bug
+c75b44e 2026-12-13 13:25:06 -0500 A9: fix poisson_mle stall on zero-background rows (found by C1splice); regression test
+e12f36a 2026-12-13 13:13:09 -0500 referee round 2 prompt; R1 report in repo
+215ea5b 2026-12-13 13:12:46 -0500 STATUS
+02b8d25 2026-12-13 13:12:35 -0500 RESULTS: revised per referee R1 (library rows beside headline, inconclusive verdict first, H2 conditional on A4, E3 wording, hang-up, gain not blind)
+7fc81e0 2026-12-13 13:10:59 -0500 A8: post-referee fixes and checks, disclosed
+501e1cc 2026-12-13 13:10:07 -0500 R1: keep zero-abundance draws in E2/E3b; library likelihood comparison; ESD synthetic test
+57555df 2026-12-13 13:02:49 -0500 R1: C1splice control for the reported spliced CH4/H2
+16a1c5a 2026-12-13 12:48:24 -0500 referee prompt
+d967928 2026-12-13 12:47:29 -0500 STATUS
+74f3a57 2026-12-13 12:47:13 -0500 Comparison with the independent Antigravity analysis (post-freeze): H2 gap reproduced from their input choices
+bd728a2 2026-12-13 12:45:50 -0500 RESULTS.md: blind result computed and frozen (before reading the Antigravity release)
+c7b081a 2026-12-13 12:44:52 -0500 A6 primary real fits + derived; hang-up sensitivity rows
+686b356 2026-12-13 12:32:48 -0500 Fixed-gain variant real results + derived; C5 scrambled control (minors fail: invented in 3/4 background spectra)
+7690a4a 2026-12-13 12:17:34 -0500 derive: per-library (A7) and tag (A6 primary)
+ae84b92 2026-12-13 12:17:13 -0500 A7: primary CSN = INMS library (C1mix failed); C2b consequence triggered; eval of C1mix/C2b
+4f7ca28 2026-12-13 12:09:11 -0500 A6: empirical C1/C2 gain 5449±161 vs archive 4459.6; gain nuisance U[4460,5700] on counter-2 rows; permanent test
+a0cf545 2026-12-13 12:05:46 -0500 Controls C1-C3 complete (results/controls_summary.json, detection_thresholds.json)
+7944ce2 2026-12-13 11:31:31 -0500 derive.py: E1 ratios, E2 M1/M2, E3 frozen, E3b swap-in, widening
+01c26a2 2026-12-13 11:30:37 -0500 A5: E3 frozen test kept; C2b consequence; E3b flux-likelihood swap-in (post-hoc)
+333afde 2026-12-13 11:30:25 -0500 C2b fix: masses for contaminants; AFFHOLDER_REPRO + affholder likelihood swap-in (from helper)
+bf75201 2026-12-13 11:29:25 -0500 Added control C2b (disclosed): null with out-of-library contaminants; CAL_05 contaminant patterns
+2bc7098 2026-12-13 10:44:19 -0500 real-fit pipeline (not yet run), controls evaluator, STATUS
+9169eee 2026-12-13 10:43:25 -0500 fit2 on real row structures, INMS/NIST/OSNB libraries, controls2 harness; MLE init-units bug fix + regression test
+bdef7bb 2026-12-13 10:39:16 -0500 A4 amendment before composition fit: OSNB H2O->H2+ from Song 2021 (CS lab value includes wall H2)
+2e0242c 2026-12-13 10:38:55 -0500 spectra: A3 windows and OSNB envelope
+eae3893 2026-12-13 10:38:25 -0500 A3 amendment before composition fit: CSN hang-up window rule, OSNB Waite window, sweep envelope, H2 transmission nuisance
+e92a873 2026-12-13 10:35:31 -0500 A2 amendment before any composition fit: counters, ram factor, OSNB 4-channel fit and OS water sensitivity nuisance, CH4/H2 splice, time profile, H2 spikes; extractor
+092a20d 2026-12-13 10:32:06 -0500 INMS PDS CAL_05 closed-source patterns + sensitivities parsed
+5de1b95 2026-12-13 10:31:21 -0500 INMS inventory (V2.0)
+01829b3 2026-12-13 10:23:57 -0500 STATUS
+2bdebd4 2026-12-13 10:23:48 -0500 A1 amendment (before counts): E2 mappings M1/M2, E3 abiotic range from Affholder code; E2-C Waite repro PASS (M1 53-125 kJ/mol pH 9-11); prior art
+8d730bc 2026-12-13 10:07:32 -0500 Memory cap 0.5 GB: default 1 worker
+0259fe9 2026-12-13 10:06:58 -0500 Impl B: library, Poisson MLE with nuisance MC, synth generator, controls harness, unit tests
+3b456c2 2026-12-13 10:03:48 -0500 FREEZE before any INMS/CDA counts are opened; STATUS

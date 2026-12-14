@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "What do the public Cassini INMS plume data say about methanogenesis at Enceladus? A pre-registered refit with fragmentation degeneracies propagated"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-14
+doi: "10.5281/zenodo.ZENODO_ID"
+repository-code: "https://github.com/rpinho/enceladus-inms-methanogenesis-2026"
+keywords: [Enceladus, Cassini, INMS, methanogenesis, hydrogen, methane, habitability, pre-registration]

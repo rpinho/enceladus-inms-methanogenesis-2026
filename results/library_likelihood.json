@@ -1,0 +1,58 @@
+{
+ "E14": {
+  "INMS": {
+   "logL_nominal": 4029523.8006442855,
+   "logL_best_of_200_nuisance": 4031687.6219964204,
+   "logL_median_nuisance": 4028197.838688813
+  },
+  "NIST": {
+   "logL_nominal": 4005711.0135206333,
+   "logL_best_of_200_nuisance": 4025983.1463575764,
+   "logL_median_nuisance": 4004022.936775257
+  },
+  "dlogL_INMS_minus_NIST_nominal": 23812.787123652175,
+  "dlogL_INMS_minus_NIST_best": 5704.475638844073
+ },
+ "E17": {
+  "INMS": {
+   "logL_nominal": 4077557.374749328,
+   "logL_best_of_200_nuisance": 4079314.480299418,
+   "logL_median_nuisance": 4076747.08128714
+  },
+  "NIST": {
+   "logL_nominal": 4047051.4907580083,
+   "logL_best_of_200_nuisance": 4072521.316100049,
+   "logL_median_nuisance": 4046972.8008758808
+  },
+  "dlogL_INMS_minus_NIST_nominal": 30505.883991319686,
+  "dlogL_INMS_minus_NIST_best": 6793.164199369028
+ },
+ "E18": {
+  "INMS": {
+   "logL_nominal": 3832423.9040302453,
+   "logL_best_of_200_nuisance": 3834073.360869768,
+   "logL_median_nuisance": 3831101.9433349296
+  },
+  "NIST": {
+   "logL_nominal": 3800891.2589347465,
+   "logL_best_of_200_nuisance": 3828585.222949439,
+   "logL_median_nuisance": 3801130.7906472967
+  },
+  "dlogL_INMS_minus_NIST_nominal": 31532.645095498767,
+  "dlogL_INMS_minus_NIST_best": 5488.137920328882
+ },
+ "E21": {
+  "INMS": {
+   "logL_nominal": 745445.527192559,
+   "logL_best_of_200_nuisance": 748142.3675929605,
+   "logL_median_nuisance": 744934.4779550075
+  },
+  "NIST": {
+   "logL_nominal": 728646.7514438175,
+   "logL_best_of_200_nuisance": 737762.6425252877,
+   "logL_median_nuisance": 728792.7112861963
+  },
+  "dlogL_INMS_minus_NIST_nominal": 16798.775748741464,
+  "dlogL_INMS_minus_NIST_best": 10379.725067672785
+ }
+}
