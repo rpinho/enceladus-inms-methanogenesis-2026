@@ -80,8 +80,10 @@ the 5.8 % in the bottom line is all draws pooled (real_summary_A9.json).
 CH4 excess (E3, frozen): abiotic upper end = 99th percentile of CH4/H2 in Affholder's H̄ + H_ab simulations
 (their public code, commit 337953c, simulator reproduced exactly; AFFHOLDER_REPRO.md) = 317. P_exc = 0.000 →
 **does not survive** for the pooled and H̄ variants in every library. Against H_ab alone (p99 = 0.035):
-P_exc = 0.89 (INMS) / 0.62 (mixture) / 0.35 (NIST). In their code the flux bounds appear to be high by ×1.80,
-an apparent unit inconsistency; E3b is shown with both values and does not depend on it.
+P_exc = 0.89 (INMS) / 0.62 (mixture) / 0.35 (NIST). Their observed flux box corresponds to a plume water rate of
+about 360 kg/s at 55.5 mol/kg (the code comment says 200 kg/s); published rates span roughly 200–1,000 kg/s, so this
+is a water-rate choice, not shown to be an error. E3b is shown with both readings (keys "affholder_6.307e11" and
+"corrected_3.50e11", the latter meaning 200 kg/s at 55.5 mol/kg) and does not depend on it.
 
 ## Controls (results/controls_summary.json)
 - C1 recovery (500 OSNB + 300 E14-CSN + 200 E21-CSN synthetic spectra on the real row structures, generated

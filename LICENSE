@@ -7,5 +7,6 @@ Exceptions:
 - src_affholder/ re-implements parts of the code of Affholder et al. (2021), which is under the MIT License; see
   src_affholder/NOTICE_AFFHOLDER_MIT.txt.
 - The Cassini INMS data (downloaded by fetch_data.sh, not included) are public NASA PDS data
-  (CO-S-INMS-3-L1A-U-V2.0, DOI 10.17189/5nmj-7540). NIST mass spectra summarised in data/fragpatterns_nist.csv
+  (CO-S-INMS-3-L1A-U-V2.0, https://pds-ppi.igpp.ucla.edu/data/CO-S-INMS-3-L1A-U-V2.0/; the DOI printed in its
+  catalog, 10.17189/5nmj-7540, did not resolve on 2026-12-14; V1.0 is doi:10.17189/1519605). NIST mass spectra summarised in data/fragpatterns_nist.csv
   are from the NIST Chemistry WebBook.

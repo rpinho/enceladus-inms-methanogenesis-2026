@@ -208,3 +208,10 @@ Wording fixes only, plus one check: src/mle_compare.py compares the A9 optimiser
 (src/fit_mc_preA9.py, kept verbatim) on 200 nuisance draws × (real counts, Poisson resample) per spectrum, for
 E21 OSNB and E14/E17/E18/E21 CSN: the new logL is never lower by more than 4e-4; the old one stalled once in 400
 E21 OSNB fits (new better by 3,829). The CSN C1 controls ran n = 300/200, below the frozen 500 (deviation, disclosed).
+
+## v1.1 corrections (2026-12-14, after release; from a prior-art audit)
+- The ×1.80 factor in Affholder et al.'s flux box (A1/E3b text above, "high by ×1.80") is a plume water-rate choice
+  (≈360 kg/s at 55.5 mol/kg, vs the 200 kg/s in their code comment), not shown to be an error. Text elsewhere now
+  says so. No number changes: E3b was already shown for both readings.
+- The PDS DOI for INMS L1A V2.0 printed in the dataset catalog (10.17189/5nmj-7540) does not resolve; the dataset is
+  cited by ID and PDS PPI URL instead (https://pds-ppi.igpp.ucla.edu/data/CO-S-INMS-3-L1A-U-V2.0/).

@@ -26,7 +26,7 @@ Code: https://gitlab.com/antonin.affholder/enceladus_bayesian_methanogenesis, cl
 | [CH4]_o | 1e-8 – 1e-6 | same |
 | Tf (K, uniform) | 300 – 620 | same |
 
-**Observation box** (`data/observations/observations.csv`): H2:CH4 = 1.333–14; ΦH2 = 2.52e9–8.83e9 mol/yr; ΦCH4 = 6.31e8–1.89e9 mol/yr. In `data_setup_script.py` these are built as `mol% × 200 kg/s × s/yr`. Mol% times kg/s gives mol/s only if water is taken as 100 mol/kg. Water is 55.5 mol/kg, so this looks like a unit inconsistency: if so, **both flux bounds are high by a factor of 1.80** (≈360 kg/s effective; this explains the PRIOR_ART "[DERIVED]" note). The ratio bounds are unaffected.
+**Observation box** (`data/observations/observations.csv`): H2:CH4 = 1.333–14; ΦH2 = 2.52e9–8.83e9 mol/yr; ΦCH4 = 6.31e8–1.89e9 mol/yr. In `data_setup_script.py` these are built as `mol% × 200 kg/s × s/yr`. Mol% times kg/s gives mol/s at 100 mol/kg. With water at 55.5 mol/kg the box corresponds to a water rate of about 360 kg/s rather than the 200 kg/s in the code comment. Published plume water rates span roughly 200 to 1,000 kg/s, so this may be an intended choice; we could not tell from the code alone and do not call it an error. We show the flux comparison for both readings (their box, and the box ×1/1.80 for 200 kg/s at 55.5 mol/kg). The ratio bounds are unaffected.
 
 **Eq. 17 (Author Correction).** `universal_htv.Dgdiss` computes `200 + 18*(6-NoC)**1.8 + exp(((( -0.2-gamma)**2)**0.16)*(3.6+0.4*NoC))` kJ/C-mol × 1000. The **0.16 exponent is present**, so the code has the corrected form (Kleerebezem & van Loosdrecht 2010). The erratum fixed a typesetting error and the published runs are unaffected. With NoC = 1 and γ = 4 (from `data_htv.methanogens`, the dict the simulator uses), ΔG_diss ≈ 1.09e6 J/C-mol. The uncorrected form would give exp(70.6). Minor unrelated slip: `data_htv.BioRunMeth['gamma'] = NoC` (=1). The simulator uses only `tau` from BioRunMeth, so this has no effect. Another dead-code bug: `biosims.makeOnePrior` returns `'CH4f': CO2o`, but it is unused, since `makePriors` is used.
 
@@ -108,7 +108,7 @@ Fraction of samples with all three observables inside the box: std H̄ 0, H_ab 0
 - `to_log_posterior(R1, FH2, FCH4)` converts linear draws.
 - Also provided: `tablegen_labels` (their labelling, same RNG stream), `published_style_likelihoods` (their ED Fig. 5 quantity), `safe_load_npy`.
 - Example, joint 2-D box likelihood (not in the paper), standard P(B|H) = 0.5: H̄ 1.1e-8, H_ab 2.3e-11, B 4.0e-3. Higher CH4: 5.8e-4, 2.4e-3, 5.8e-3.
-- Caveat: if our posterior for ΦH2 and ΦCH4 uses a different water-rate convention than their box, the 1.80× unit factor above shifts the flux comparison. The ratio is unaffected.
+- Caveat: if our posterior for ΦH2 and ΦCH4 uses a different water-rate convention than their box, the ×1.80 water-rate factor above shifts the flux comparison. The ratio is unaffected.
 
 ## 6. Deviations and assumptions
 

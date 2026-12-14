@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PCT = [2.5, 16, 50, 84, 97.5]
 IO = {"H2O": 0, "H2": 1, "CO2": 2, "M28": 3}
 IC = {s: k for k, s in enumerate(CSN_SPECIES)}
-WATER = {"affholder_6.307e11": 6.307e11, "corrected_3.50e11": 6.307e11 / 1.80}
+WATER = {"affholder_6.307e11": 6.307e11, "corrected_3.50e11": 6.307e11 / 1.80}  # "corrected" = 200 kg/s at 55.5 mol/kg; a water-rate reading, not a bug fix (v1.1)
 
 
 def q(x):

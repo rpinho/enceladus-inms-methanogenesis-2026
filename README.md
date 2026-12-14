@@ -6,7 +6,7 @@ The question: using only the public Cassini INMS archive, how well do the Encela
 H2, CH4 and CO2, the energy available to methanogens, and the claim that the plume has more CH4 than abiotic
 serpentinization explains (Waite et al. 2017, Affholder et al. 2021)?
 
-We refit the raw INMS counts from the PDS (L1A V2.0, DOI 10.17189/5nmj-7540) for the E14, E17 and E18 closed-source
+We refit the raw INMS counts from the PDS (dataset CO-S-INMS-3-L1A-U-V2.0, https://pds-ppi.igpp.ucla.edu/data/CO-S-INMS-3-L1A-U-V2.0/) for the E14, E17 and E18 closed-source
 passes and the E21 open-source pass. Fragmentation patterns, sensitivities, transmission and the counter gain are
 all free within priors, so their degeneracies end up in the intervals. `FREEZE.md` fixed the estimands, controls
 and thresholds before any count was opened. Changes are listed in `FREEZE_AMENDMENTS.md` (A1–A7 before the outputs

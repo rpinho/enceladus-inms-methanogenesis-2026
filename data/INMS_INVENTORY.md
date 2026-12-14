@@ -16,7 +16,7 @@ Two versions of the PPI L1A dataset exist, and both were downloaded for each fly
 
 | version | DOI / status | what it is |
 |---|---|---|
-| **CO-S-INMS-3-L1A-U-V2.0** (published 2025-06-27) | DOI 10.17189/5nmj-7540. **Supersedes V1.0.** | Every file is processing version **V06**, reprocessed 2019 (`PRODUCT_CREATION_TIME 2019-177`, labels 2025-05-23). Fixes LST sign, `ram_angle_t`, `clock_angle_t` and pointing gaps (filled with predict CKs). See `docs/CO-S-INMS-3-L1A-U-V2.0/ERRATA.TXT`. |
+| **CO-S-INMS-3-L1A-U-V2.0** (published 2025-06-27) | DOI 10.17189/5nmj-7540 as printed in the dataset catalog; it did not resolve at doi.org or DataCite on 2026-12-14 (V1.0 is 10.17189/1519605). **Supersedes V1.0.** | Every file is processing version **V06**, reprocessed 2019 (`PRODUCT_CREATION_TIME 2019-177`, labels 2025-05-23). Fixes LST sign, `ram_angle_t`, `clock_angle_t` and pointing gaps (filled with predict CKs). See `docs/CO-S-INMS-3-L1A-U-V2.0/ERRATA.TXT`. |
 | CO-S-INMS-3-L1A-U-V1.0 (2023-01-26) | superseded | 2011/2012 days are processing **V05** (76 columns, no rate/error columns, no ram/clock angle). The 2015 day is the **old V06** that V2.0 replaced. Kept for cross-checks only. |
 
 Use **V2.0** as the primary data. The PDS3 directory layout is different from the one first guessed. V2.0 has no `SATURN/` level, and files are grouped by month and then by day:
