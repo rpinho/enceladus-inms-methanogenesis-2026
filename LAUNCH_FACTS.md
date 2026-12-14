@@ -3,7 +3,7 @@
 Facts any announcement may use. Nothing else. Lane rule: nothing posted on X from this lane.
 
 - Repo: https://github.com/rpinho/enceladus-inms-methanogenesis-2026
-- DOI: 10.5281/zenodo.ZENODO_ID (https://doi.org/10.5281/zenodo.ZENODO_ID)
+- DOI: 10.5281/zenodo.25191906 (https://doi.org/10.5281/zenodo.25191906)
 - What: a pre-registered refit of the raw public Cassini INMS counts (E14, E17, E18 closed source; E21 open source),
   with fragmentation-pattern, sensitivity, transmission and counter-gain degeneracies propagated.
 - H2/H2O 1.6% (95%: 0.45–5.8%), conditional on the open-source H2O→H2+ fraction (A4); 0.06% (0–2.1%) under the
