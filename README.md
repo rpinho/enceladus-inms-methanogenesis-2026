@@ -1,6 +1,6 @@
 # What do the public Cassini INMS plume data say about methanogenesis at Enceladus?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191906.svg)](https://doi.org/10.5281/zenodo.25191906)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191905.svg)](https://doi.org/10.5281/zenodo.25191905)
 
 The question: using only the public Cassini INMS archive, how well do the Enceladus plume measurements pin down
 H2, CH4 and CO2, the energy available to methanogens, and the claim that the plume has more CH4 than abiotic
